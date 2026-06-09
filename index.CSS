@@ -1,0 +1,198 @@
+/* إعدادات الألوان العامة والثيم المظلم */
+:root {
+    --bg-color: #0b0c10;
+    --secondary-bg: #1f2833;
+    --primary-purple: #bf00ff;
+    --accent-light: #e0b0ff;
+    --midnight-purple: #2e1a47;
+    --chidori-blue: #00d4ff;
+    --sharingan-red: #ff0000;
+    --text-color: #ffffff;
+    --youtube-red: #ff0000;
+    --twitch-purple: #9146ff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at center, var(--midnight-purple) 0%, #0b0c10 100%);
+    background-attachment: fixed;
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* حاوية البروفايل الرئيسية */
+.profile-container {
+    background-color: var(--secondary-bg);
+    width: 90%;
+    max-width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(191, 0, 255, 0.2);
+    overflow: hidden;
+    text-align: center;
+    border: 1px solid rgba(191, 0, 255, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.profile-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(191, 0, 255, 0.4);
+}
+
+/* الغلاف والصورة الشخصية */
+.cover-photo {
+    background: linear-gradient(135deg, #1a0a2e, #3b0a45, #1a0a2e);
+    height: 120px;
+    position: relative;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 4px solid var(--primary-purple);
+    position: absolute;
+    bottom: -55px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    object-fit: cover;
+}
+
+/* تفاصيل الجيمر */
+.profile-details {
+    padding: 70px 20px 20px 20px;
+}
+
+.gamer-tag {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 10px 0 5px 0;
+    color: var(--accent-light);
+    text-shadow: 0 0 8px var(--chidori-blue);
+    letter-spacing: 1px;
+    animation: neon-pulse 2s infinite alternate;
+}
+
+@keyframes neon-pulse {
+    from {
+        text-shadow: 0 0 8px var(--chidori-blue);
+    }
+    to {
+        text-shadow: 0 0 15px var(--chidori-blue), 0 0 20px var(--primary-purple);
+    }
+}
+
+.gamer-title {
+    font-size: 14px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.bio {
+    font-size: 15px;
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* الإحصائيات */
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.stat-box .number {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    display: block;
+}
+
+.stat-box .label {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* الألعاب المفضلة */
+.games-section {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.games-section h3 {
+    font-size: 16px;
+    color: var(--accent-light);
+    margin-bottom: 10px;
+    border-right: 3px solid var(--accent-light);
+    padding-right: 10px;
+}
+
+.game-badges {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    background-color: rgba(191, 0, 255, 0.1);
+    color: var(--accent-light);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    border: 1px solid rgba(191, 0, 255, 0.3);
+}
+
+/* أزرار التواصل الاجتماعي */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.social-links .youtube {
+    background-color: var(--youtube-red);
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+}
+
+.social-links .twitch {
+    background-color: var(--twitch-purple);
+    box-shadow: 0 4px 15px rgba(145, 70, 255, 0.3);
+}
+
+.social-links a:hover {
+    background-color: #fff;
+    transform: scale(1.05);
+}
+
+.social-links .youtube:hover {
+    color: var(--youtube-red);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+.social-links .twitch:hover {
+    color: var(--twitch-purple);
+    box-shadow: 0 0 20px rgba(145, 70, 255, 0.5);
+}
